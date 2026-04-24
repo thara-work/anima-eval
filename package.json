@@ -1,0 +1,48 @@
+{
+  "name": "anima-eval",
+  "version": "0.1.0",
+  "description": "Open-source calibration harness for probabilistic forecasters. Brier, log score, ECE, reliability diagrams.",
+  "license": "Apache-2.0",
+  "author": "Anima",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./scorer": "./src/scorer.js",
+    "./harness": "./src/harness.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thara-work/anima-eval.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thara-work/anima-eval/issues"
+  },
+  "homepage": "https://github.com/thara-work/anima-eval#readme",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  },
+  "keywords": [
+    "forecasting",
+    "calibration",
+    "brier-score",
+    "log-score",
+    "ece",
+    "reliability-diagram",
+    "probabilistic-prediction"
+  ]
+}
